@@ -1,9 +1,23 @@
 {
   "service": "BTLB Feed Monitor",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T17:07:38.058Z",
-  "lastSuccessfulCheck": "2026-11-28T13:33:06.488Z",
-  "monitoredArticles": 73,
-  "pendingCount": 0,
-  "pendingReviews": []
+  "generatedAt": "2026-11-29T13:33:07.812Z",
+  "lastSuccessfulCheck": "2026-11-29T13:33:07.251Z",
+  "monitoredArticles": 74,
+  "pendingCount": 1,
+  "pendingReviews": [
+    {
+      "id": "tag:blogger.com,1999:blog-5793283855177519383.post-5661460533494917047",
+      "title": "Research Journal #42 — Before Testing the Fix, Measure the Baseline",
+      "url": "https://www.beyond-the-light-barrier.com/2026/11/research-journal-42-before-testing-the-fix-measure-the-baseline.html",
+      "published": "2026-11-28T13:48:34.204-06:00",
+      "updated": "2026-11-28T13:48:34.205-06:00",
+      "fingerprint": "1ec2be246493a53966acfd40839b4e4113affffd199ae3bd6461bed6719fbced",
+      "classification": "NEW",
+      "status": "PENDING",
+      "detectedAt": "2026-11-29T13:33:06.724Z",
+      "contentPath": "articles/5661460533494917047/1ec2be246493a53966acfd40839b4e4113affffd199ae3bd6461bed6719fbced.json",
+      "contentSha256": "05d027d971bf85c8f780692f4302b25759d9d8e3fbbfad6c0324dd981083d17a"
+    }
+  ]
 }
