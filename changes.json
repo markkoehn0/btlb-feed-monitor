@@ -1,9 +1,23 @@
 {
   "service": "BTLB Feed Monitor",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:33:07.133Z",
-  "lastSuccessfulCheck": "2026-12-04T13:33:06.562Z",
-  "monitoredArticles": 74,
-  "pendingCount": 0,
-  "pendingReviews": []
+  "generatedAt": "2026-12-05T13:33:06.698Z",
+  "lastSuccessfulCheck": "2026-12-05T13:33:06.256Z",
+  "monitoredArticles": 75,
+  "pendingCount": 1,
+  "pendingReviews": [
+    {
+      "id": "tag:blogger.com,1999:blog-5793283855177519383.post-88158864145214575",
+      "title": "Research Journal #43 — When Different Paths Look the Same",
+      "url": "https://www.beyond-the-light-barrier.com/2026/12/research-journal-43-when-different-paths-look-the-same.html",
+      "published": "2026-12-04T22:04:18.099-06:00",
+      "updated": "2026-12-04T22:04:18.099-06:00",
+      "fingerprint": "b9553f88dadfa222e268d308e0d93a766770f07d67bb32f8a1022db1965369fe",
+      "classification": "NEW",
+      "status": "PENDING",
+      "detectedAt": "2026-12-05T13:33:05.981Z",
+      "contentPath": "articles/88158864145214575/b9553f88dadfa222e268d308e0d93a766770f07d67bb32f8a1022db1965369fe.json",
+      "contentSha256": "a715009e1dc8f21b577d9710db9f42d2959630b532594aee2064bd5604bc9b98"
+    }
+  ]
 }
