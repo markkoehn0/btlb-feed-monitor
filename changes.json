@@ -1,8 +1,8 @@
 {
   "service": "BTLB Feed Monitor",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:33:07.397Z",
-  "lastSuccessfulCheck": "2026-12-24T13:33:07.024Z",
+  "generatedAt": "2026-12-25T13:33:06.942Z",
+  "lastSuccessfulCheck": "2026-12-25T13:33:06.519Z",
   "monitoredArticles": 75,
   "pendingCount": 0,
   "pendingReviews": []
